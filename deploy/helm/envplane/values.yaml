@@ -642,11 +642,11 @@ envplane-runner:
   fullnameOverride: envplane-runner
   image:
     repository: ghcr.io/envplane/runner
-    tag: "sha-6f3291155e5c088af26a636e4e9461d8816a863a"
-    digest: "sha256:5860761c261cc4a2fbe9f83d13e586cb6c1ba245c90278ab8bc0aedfd68b955d"
+    tag: "sha-3e7b19f284dca7088b6f7943ebded7587708b684"
+    digest: "sha256:e8fd7c8cae90f22236a4989c49408e417b39739f794ef63fc99fc71bb772d83b"
     pullPolicy: IfNotPresent
-    sourceRevision: "6f3291155e5c088af26a636e4e9461d8816a863a"
-    release: "sha-6f3291155e5c088af26a636e4e9461d8816a863a"
+    sourceRevision: "3e7b19f284dca7088b6f7943ebded7587708b684"
+    release: "sha-3e7b19f284dca7088b6f7943ebded7587708b684"
   imagePullSecrets: []
   replicaCount: 1
   resources: {}
