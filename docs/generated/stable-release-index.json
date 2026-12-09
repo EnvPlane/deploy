@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "0.4.766",
-  "sourceRevision": "73103ce87c084581ce73df26be7cf1e59e2549b4",
+  "version": "0.4.767",
+  "sourceRevision": "219c2adf504ba998a9adda511db18b8b3398e4b5",
   "chart": {
     "repository": "oci://ghcr.io/envplane/envplane",
-    "digest": "sha256:882f528cb8a0a3c401eab60d253cb170f7ac2e8fff3983912ac726d1b5b9c3c1"
+    "digest": "sha256:9eac49f22b5a22c738908473efe2d2940338ac1a9cc1fe43be3e233ace221685"
   },
   "support": {
     "kubernetes": {
@@ -26,7 +26,7 @@
   "install": {
     "release": "envplane",
     "namespace": "envplane",
-    "command": "helm upgrade --install envplane oci://ghcr.io/envplane/envplane --version 0.4.766 --namespace envplane --create-namespace --wait",
+    "command": "helm upgrade --install envplane oci://ghcr.io/envplane/envplane --version 0.4.767 --namespace envplane --create-namespace --wait",
     "prerequisites": [
       "kubernetes",
       "helm",
