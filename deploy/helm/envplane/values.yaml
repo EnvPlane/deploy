@@ -385,11 +385,11 @@ envplane-control-plane:
     enabled: true
   image:
     repository: ghcr.io/envplane/api
-    tag: "sha-6f4d318abf185d55666c8117ab99f56dc1b469cb"
-    digest: "sha256:b5c979599d7481e829a36ef5b06c1312b29e83bc6d486ac4619103544c3cac03"
+    tag: "sha-7cc8d206e9da021091fd4119bde3c65bc0dc9c6f"
+    digest: "sha256:56128ba183d5958d282cae42db64c3ae67393f8e16a50e5d41c05c441a7db9ce"
     pullPolicy: IfNotPresent
-    sourceRevision: "6f4d318abf185d55666c8117ab99f56dc1b469cb"
-    release: "sha-6f4d318abf185d55666c8117ab99f56dc1b469cb"
+    sourceRevision: "7cc8d206e9da021091fd4119bde3c65bc0dc9c6f"
+    release: "sha-7cc8d206e9da021091fd4119bde3c65bc0dc9c6f"
   imagePullSecrets: []
   replicaCount: 1
   resources: {}
