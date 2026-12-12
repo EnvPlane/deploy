@@ -3,10 +3,10 @@ module github.com/envplane/deploy
 go 1.26.11
 
 require (
-	helm.sh/helm/v3 v3.22.1
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	helm.sh/helm/v3 v3.22.2
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 )
 
 require (
